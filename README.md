@@ -1,5 +1,4 @@
 # 👋 Hey, I'm Raunak Ranjan
-# Hey, I'm Raunak Ranjan 👋
 
 ### CSE Student • Developer • AI & Web Enthusiast
 ### Computer Science Student | Developer | Building with AI & Web
