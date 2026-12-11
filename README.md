@@ -1,88 +1,41 @@
-<p align="center">
-  <img src="./assets/github-banner.png" width="100%" />
-</p>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,react,nodejs,tailwind,vite,git,github,vscode&theme=dark" />
-</p>
-⚡ Tech Stack
+&#x20;\<p align="center">
+&#x20; \<img src="./assets/github-banner.png" width="100%" alt="Raunak Ranjan" />
+\</p>
 
-## 📊 GitHub Statistics
+\<h1 align="center">Raunak Ranjan\</h1>
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=raunak-ranjan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raunak-ranjan&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">   B.Tech Computer Science Undergraduate · KIIT   \<br />   Exploring Software Engineering, Web Development & Artificial Intelligence. \</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=raunak-ranjan&theme=tokyonight&hide_border=true" />
-</p>
-
-# Hey, I'm Raunak Ranjan 👋
-
-### Computer Science Student | Developer | Building with AI & Web
-
-I enjoy building practical software products, experimenting with emerging technologies, and turning ideas into working applications.
-
-Currently pursuing Computer Science at **KIIT, Bhubaneswar, India**.
+\<p align="center">   \<a href="[https://www.linkedin.com/in/raunak-ranjan-dev/](https://www.linkedin.com/in/raunak-ranjan-dev/)">LinkedIn\</a>   \&nbsp;·\&nbsp;   \<a href="mailto\:raunakranjan.dev\@gmail.com">Email\</a>   \&nbsp;·\&nbsp;   \<a href="[https://github.com/raunak-ranjan](https://github.com/raunak-ranjan)">GitHub\</a> \</p>
 
 ---
 
-### 🧑‍💻 About Me
+### About
 
-- 🎓 Computer Science undergraduate at KIIT
-- 🤖 Interested in Artificial Intelligence and LLM applications
-- 🌐 Exploring modern web development
-- 💡 Building projects that solve real-world problems
-- 📚 Strengthening Data Structures, Algorithms and Computer Science fundamentals
+I'm a Computer Science undergraduate at **KIIT, Bhubaneswar, India**, interested in building practical software and exploring emerging technologies.
 
----
+I enjoy learning through hands-on development, experimenting with new tools, and turning ideas into working applications.
 
-### ⚡ Tech Stack
+- Currently exploring full-stack development and AI.
+- Interested in software engineering and modern web technologies.
+- Continuously improving my programming and problem-solving skills.
 
-**Languages**
+### Technologies
 
-`C` `C++` `Python` `JavaScript` `TypeScript`
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,react,nodejs,tailwind,vite,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,react,nodejs,tailwind,vite,git,github,vscode\&theme=dark)" alt="Technology stack" />
+\</p>
 
-**Web Development**
+### Selected Project
 
-`HTML` `CSS` `JavaScript` `React`
+[**RailMate**](https://github.com/raunak-ranjan/railmate)
 
-**Tools & Technologies**
+A train journey companion focused on accessible journey information and offline-ready functionality.
 
-`Git` `GitHub` `Node.js` `Vite` `REST APIs`
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| [RailMate](https://github.com/raunak-ranjan/railmate) | Train journey companion with offline-ready features |
-| [Nexus AI](https://github.com/raunak-ranjan/nexus-ai) | AI chat assistant powered by OpenRouter |
-| [Homing-Windows](https://github.com/raunak-ranjan/Homing-Windows) | Privacy-first Windows file management |
-| [Diwali Mela](https://github.com/raunak-ranjan/diwali-mela) | Interactive 3D browser game |
-
-🌐 **Live Project:** [RailMate](https://railmate-rho.vercel.app/)
+[Live Demo ↗](https://railmate-rho.vercel.app/) · [Source Code ↗](https://github.com/raunak-ranjan/railmate)
 
 ---
 
-### 🎯 Currently Focused On
-
-- Improving problem-solving skills
-- Learning full-stack development
-- Exploring AI-powered applications
-- Building better software projects
-- Contributing to open source
-
----
-
-### 🤝 Let's Connect
-
-- GitHub: [@raunak-ranjan](https://github.com/raunak-ranjan)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/raunak-ranjan-dev/)
-
----
-
-<p align="center">
-  <i>"Build things. Learn constantly. Make them better."</i>
-</p>
+\<p align="center">
+&#x20; \<sub>Learning continuously. Building thoughtfully.\</sub>
+\</p>
