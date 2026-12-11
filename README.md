@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github-banner.png" width="100%" />
+  <img src="./assets/github-banner.png" width="100%" />
 </p>
 
 # Hey, I'm Raunak Ranjan 👋
