@@ -5,6 +5,7 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,react,nodejs,tailwind,vite,git,github,vscode&theme=dark" />
 </p>
 ⚡ Tech Stack
+
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -15,6 +16,7 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=raunak-ranjan&theme=tokyonight&hide_border=true" />
 </p>
+
 # Hey, I'm Raunak Ranjan 👋
 
 ### Computer Science Student | Developer | Building with AI & Web
